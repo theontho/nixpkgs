@@ -30058,6 +30058,11 @@
     github = "TheOnlyMrCat";
     githubId = 23222857;
   };
+  theontho = {
+    name = "theontho";
+    github = "theontho";
+    githubId = 22130;
+  };
   therealansh = {
     email = "tyagiansh23@gmail.com";
     github = "therealansh";
